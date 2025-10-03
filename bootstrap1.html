@@ -1,0 +1,490 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link  rel="stylesheet" type="text/css" href="style5.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  </head>
+  <body>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">iCoder</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="about.html">About</a>
+              </li>
+
+               
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Contact us</a>
+                  </li>
+                  <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  To learn
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="#">Web Development</a></li>
+                  <li><a class="dropdown-item" href="#">DSA</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item" href="#">Write for us</a></li>
+                  <li><a class="dropdown-item" href="#">Support</a></li>
+                </ul>
+              </li>
+             
+            </ul>
+            <form class="d-flex" role="search">
+              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+              <button class="btn btn-outline-light" type="submit">Search</button>
+            </form>
+            <div class="mx-2">
+             <!-- Button trigger modal -->
+<button type="button" class="btn btn-secondary " data-bs-toggle="modal" data-bs-target="#exampleModal">
+  Log in
+</button>
+
+<!-- Modal -->
+<div class="modal fade heading" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Log in</h1>
+       </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="exampleInputEmail1" class="form-label">Username</label>
+            <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+           </div>
+          <div class="mb-3">
+            <label for="exampleInputPassword1" class="form-label">Password</label>
+            <input type="password" class="form-control" id="exampleInputPassword1">
+          </div>
+          <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+            <label class="form-check-label" for="exampleCheck1">I am not a rorbot</label>
+          </div>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Login</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Button trigger modal -->
+<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+Sign in
+</button>
+
+<!-- Modal -->
+<div class="modal fade heading" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5 " id="staticBackdropLabel">Welcome to iCoder!</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form>
+          <div class="mb-3">
+            <label for="exampleInputEmail1" class="form-label">Email address</label>
+            <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+          </div>
+          <h6>Date of birth</h4>
+
+          <div class="dob mx-2">
+            <select class="form-select form-select-sm mb-3 mx-2" aria-label="Small select example">
+              <option selected>Date</option>
+              <option value="1">1</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="3">4</option>
+              <option value="3">5</option>
+              <option value="3">6</option>
+              <option value="3">7</option>
+              <option value="3">8</option>
+              <option value="3">9</option>
+              <option value="3">10</option>
+              <option value="1">11</option>
+              <option value="2">12</option>
+              <option value="3">13</option>
+              <option value="3">14</option>
+              <option value="3">15</option>
+              <option value="3">16</option>
+              <option value="3">17</option>
+              <option value="3">18</option>
+              <option value="3">19</option>
+              <option value="3">20</option>
+              <option value="1">21</option>
+              <option value="2">23</option>
+              <option value="3">24</option>
+              <option value="3">25</option>
+              <option value="3">26</option>
+              <option value="3">27</option>
+              <option value="3">28</option>
+              <option value="3">29</option>
+              <option value="3">30</option>
+              <option value="3">31</option>
+
+              
+            </select>
+            
+            <select class="form-select form-select-sm mb-3 mx-2" aria-label="Small select example">
+              <option selected>Month</option>
+              <option value="1">Jan</option>
+              <option value="2">Feb</option>
+              <option value="3">March</option>
+              <option value="3">Apr</option>
+              <option value="3">May</option>
+              <option value="3">June</option>
+              <option value="3">July</option>
+              <option value="3">Aug</option>
+              <option value="3">Sep</option>
+              <option value="3">Oct</option>
+              <option value="3">Nov</option>
+              <option value="3">Dec</option>
+            </select>
+            <select class="form-select form-select-sm mb-3 mx-2" aria-label="Small select example">
+              <option selected>Year</option>
+             
+                <option value="1980">1980</option>
+                <option value="1981">1981</option>
+                <option value="1982">1982</option>
+                <option value="1983">1983</option>
+                <option value="1984">1984</option>
+                <option value="1985">1985</option>
+                <option value="1986">1986</option>
+                <option value="1987">1987</option>
+                <option value="1988">1988</option>
+                <option value="1989">1989</option>
+                <option value="1990">1990</option>
+                <option value="1991">1991</option>
+                <option value="1992">1992</option>
+                <option value="1993">1993</option>
+                <option value="1994">1994</option>
+                <option value="1995">1995</option>
+                <option value="1996">1996</option>
+                <option value="1997">1997</option>
+                <option value="1998">1998</option>
+                <option value="1999">1999</option>
+                <option value="2000">2000</option>
+                <option value="2001">2001</option>
+                <option value="2002">2002</option>
+                <option value="2003">2003</option>
+                <option value="2004">2004</option>
+                <option value="2005">2005</option>
+                <option value="2006">2006</option>
+                <option value="2007">2007</option>
+                <option value="2008">2008</option>
+                <option value="2009">2009</option>
+                <option value="2010">2010</option>
+                <option value="2011">2011</option>
+                <option value="2012">2012</option>
+                <option value="2013">2013</option>
+                <option value="2014">2014</option>
+                <option value="2015">2015</option>
+                <option value="2016">2016</option>
+              
+              
+               
+              
+            </select>
+           </div>
+          <div class="input-group has-validation">
+             
+            <div class="form-floating is-invalid">
+              <input type="text" class="form-control is-invalid" id="floatingInputGroup2" placeholder="Username" required>
+              <label for="floatingInputGroup2">Username</label>
+            </div>
+            <div class="invalid-feedback">
+              Please choose a username.
+            </div>
+          </div>
+          <div class="mb-3">
+            <label for="exampleInputPassword1" class="form-label">Password</label>
+            
+            <input type="password" class="form-control" id="exampleInputPassword1">
+            <div id="emailHelp" class="form-text">Make a strong password with upper case and lower case alphabets,numbers and symbols.</div>
+
+          </div>
+          <div class="mb-3">
+            <label for="exampleInputPassword1" class="form-label"> Confirm Password</label>
+            
+            <input type="password" class="form-control" id="exampleInputPassword1">
+ 
+          </div>
+          <div class="mb-3 form-check">
+            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+            <label class="form-check-label" for="exampleCheck1">I am not a robot</label>
+          </div>
+         
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Create an account</button>
+
+      </div>
+    </div>
+  </div>
+</div>            </div>
+          </div>
+        </div>
+      </nav>
+  
+      <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active" data-bs-interval="6000">
+            <img src="https://images.unsplash.com/photo-1502945015378-0e284ca1a5be?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fHdlYnNpdGV8ZW58MHx8MHx8fDA%3D" class="d-block w-100" alt="..." height="500">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Welcome to iCoder </h5>
+              <p>Technology,Web Development and Trends</p>
+              <button class="btn btn-danger" type="submit">Data science</button>
+              <button class="btn btn-success" type="submit">Trends</button>
+              <button class="btn btn-primary" type="submit">Web Developement</button>
+            </div>
+          </div>
+          <div class="carousel-item" data-bs-interval="5000">
+            <img src="https://images.unsplash.com/photo-1523961131990-5ea7c61b2107?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8dGVjaHxlbnwwfHwwfHx8MA%3D%3D" class="d-block w-100" alt="..." height="500">
+            <div class="carousel-caption d-none d-md-block">
+              <h5>Your opportunity to grow</h5>
+              <p>Explore your interest and passion</p>
+              <button class="btn btn-danger" type="submit">Data science</button>
+              <button class="btn btn-success" type="submit">Trends</button>
+              <button class="btn btn-primary" type="submit">Web Developement</button>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8N3x8d2Vic2l0ZXxlbnwwfHwwfHx8MA%3D%3D" class="d-block w-100" alt="..." height="500">
+            <div class="carousel-caption d-none d-md-block">
+              <h5> Connect and complete </h5>
+              <p> A platfrom that helps you evaluate your position</p>
+              <button class="btn btn-danger" type="submit">Data science</button>
+              <button class="btn btn-success" type="submit">Trends</button>
+              <button class="btn btn-primary" type="submit">Web Developement</button>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>   
+      
+      <div class="container my-5 px-5">            
+        <div class="row mb-2"> 
+          <div class="col-md-6"> 
+            <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative"> 
+              <div class="col p-4 d-flex flex-column position-static"> 
+                <strong class="d-inline-block mb-2 text-primary-emphasis">Trend</strong> 
+                <h3 class="mb-0">Machine Learning</h3> 
+                <div class="mb-1 text-body-secondary">Nov 12</div> 
+                <p class="card-text mb-auto">Global conferences solely dedicated to coding where you can interact and grow.</p> 
+                <a href="#" class="icon-link gap-1 icon-link-hover stretched-link">
+                  Continue reading
+                 </a> 
+              </div> 
+              <div class="col-auto d-none d-lg-block"> 
+                <img class="bd-placeholder-img" width="200" height="250" src="https://plus.unsplash.com/premium_photo-1681426687411-21986b0626a8?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8dGVjaHxlbnwwfHwwfHx8MA%3D%3D" alt="Placeholder: Thumbnail">
+              </div> 
+            </div> 
+          </div> 
+          <div class="col-md-6"> 
+            <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative"> 
+              <div class="col p-4 d-flex flex-column position-static"> 
+                <strong class="d-inline-block mb-2 text-success-emphasis">Design</strong> 
+                <h3 class="mb-0">Design a web page</h3> 
+                <div class="mb-1 text-body-secondary">Nov 11</div> 
+                <p class="mb-auto">Become a pro in designing and master web development.</p> 
+                <a href="#" class="icon-link gap-1 icon-link-hover stretched-link">
+                  Continue reading
+                 </a> 
+              </div> 
+              <div class="col-auto d-none d-lg-block"> 
+                <img class="bd-placeholder-img" width="200" height="250" src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NzN8fHRlY2h8ZW58MHx8MHx8fDA%3D" alt="Placeholder: Thumbnail">
+              </div> 
+            </div> 
+          </div> 
+        </div>
+      </div>
+      
+      <div class="container my-5 px-5">            
+        <div class="row mb-2"> 
+          <div class="col-md-6"> 
+            <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative"> 
+              <div class="col p-4 d-flex flex-column position-static"> 
+                <strong class="d-inline-block mb-2 text-primary-emphasis">Interview</strong> 
+                <h3 class="mb-0">ALgorithm</h3> 
+                <div class="mb-1 text-body-secondary">Nov 12</div> 
+                <p class="card-text mb-auto">This is a wider card with supporting text below as a natural lead-in to additional content.</p> 
+                <a href="#" class="icon-link gap-1 icon-link-hover stretched-link">
+                  Continue reading
+                 </a> 
+              </div> 
+              <div class="col-auto d-none d-lg-block"> 
+                <img class="bd-placeholder-img" width="200" height="250" src="https://images.unsplash.com/photo-1547394765-185e1e68f34e?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8ODR8fHRlY2h8ZW58MHx8MHx8fDA%3D" alt="Placeholder: Thumbnail">
+              </div> 
+            </div> 
+          </div> 
+          <div class="col-md-6"> 
+            <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative"> 
+              <div class="col p-4 d-flex flex-column position-static"> 
+                <strong class="d-inline-block mb-2 text-success-emphasis">Analysis</strong> 
+                <h3 class="mb-0">Data science</h3> 
+                <div class="mb-1 text-body-secondary">Nov 11</div> 
+                <p class="mb-auto">Learn DSA by practicing selected pattern question daily.</p> 
+                <a href="#" class="icon-link gap-1 icon-link-hover stretched-link">
+                  Continue reading
+                  >
+                </a> 
+              </div> 
+              <div class="col-auto d-none d-lg-block"> 
+                <img class="bd-placeholder-img" width="200" height="250" src="https://images.unsplash.com/photo-1644325349124-d1756b79dd42?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OTJ8fHRlY2h8ZW58MHx8MHx8fDA%3D" alt="Placeholder: Thumbnail">
+              </div> 
+            </div> 
+          </div> 
+        </div>
+      </div> 
+      
+      <svg xmlns="http://www.w3.org/2000/svg" class="d-none"> 
+        <symbol id="check2" viewBox="0 0 16 16"> <path d="M13.854 3.646a.5.5 0 0 1 0 .708l-7 7a.5.5 0 0 1-.708 0l-3.5-3.5a.5.5 0 1 1 .708-.708L6.5 10.293l6.646-6.647a.5.5 0 0 1 .708 0z"></path> </symbol> 
+        <symbol id="circle-half" viewBox="0 0 16 16"> <path d="M8 15A7 7 0 1 0 8 1v14zm0 1A8 8 0 1 1 8 0a8 8 0 0 1 0 16z"></path> </symbol> 
+        <symbol id="moon-stars-fill" viewBox="0 0 16 16"> <path d="M6 .278a.768.768 0 0 1 .08.858 7.208 7.208 0 0 0-.878 3.46c0 4.021 3.278 7.277 7.318 7.277.527 0 1.04-.055 1.533-.16a.787.787 0 0 1 .81.316.733.733 0 0 1-.031.893A8.349 8.349 0 0 1 8.344 16C3.734 16 0 12.286 0 7.71 0 4.266 2.114 1.312 5.124.06A.752.752 0 0 1 6 .278z"></path> <path d="M10.794 3.148a.217.217 0 0 1 .412 0l.387 1.162c.173.518.579.924 1.097 1.097l1.162.387a.217.217 0 0 1 0 .412l-1.162.387a1.734 1.734 0 0 0-1.097 1.097l-.387 1.162a.217.217 0 0 1-.412 0l-.387-1.162A1.734 1.734 0 0 0 9.31 6.593l-1.162-.387a.217.217 0 0 1 0-.412l1.162-.387a1.734 1.734 0 0 0 1.097-1.097l.387-1.162zM13.863.099a.145.145 0 0 1 .274 0l.258.774c.115.346.386.617.732.732l.774.258a.145.145 0 0 1 0 .274l-.774.258a1.156 1.156 0 0 0-.732.732l-.258.774a.145.145 0 0 1-.274 0l-.258-.774a1.156 1.156 0 0 0-.732-.732l-.774-.258a.145.145 0 0 1 0-.274l.774-.258c.346-.115.617-.386.732-.732L13.863.1z"></path> </symbol> 
+        <symbol id="sun-fill" viewBox="0 0 16 16"> <path d="M8 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0zm-9.193 9.193a.5.5 0 0 1 0 .707L3.05 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0zm9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707zM4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.05a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708z"></path> </symbol> 
+      </svg> 
+      
+      <div class="dropdown position-fixed bottom-0 end-0 mb-3 me-3 bd-mode-toggle"> 
+        <button class="btn btn-bd-primary py-2 dropdown-toggle d-flex align-items-center" id="bd-theme" type="button" aria-expanded="false" data-bs-toggle="dropdown" aria-label="Toggle theme (dark)"> 
+          <svg class="bi my-1 theme-icon-active" aria-hidden="true"><use href="#moon-stars-fill"></use></svg> 
+          <span class="visually-hidden" id="bd-theme-text">Toggle theme</span> 
+        </button> 
+        <ul class="dropdown-menu dropdown-menu-end shadow" aria-labelledby="bd-theme-text"> 
+          <li> 
+            <button type="button" class="dropdown-item d-flex align-items-center" data-bs-theme-value="light" aria-pressed="false"> 
+              <svg class="bi me-2 opacity-50" aria-hidden="true"><use href="#sun-fill"></use></svg>
+              Light
+              <svg class="bi ms-auto d-none" aria-hidden="true"><use href="#check2"></use></svg> 
+            </button> 
+          </li> 
+          <li> 
+            <button type="button" class="dropdown-item d-flex align-items-center active" data-bs-theme-value="dark" aria-pressed="true"> 
+              <svg class="bi me-2 opacity-50" aria-hidden="true"><use href="#moon-stars-fill"></use></svg>
+              Dark
+              <svg class="bi ms-auto d-none" aria-hidden="true"><use href="#check2"></use></svg> 
+            </button> 
+          </li> 
+           <li> 
+            <button type="button" class="dropdown-item d-flex align-items-center" data-bs-theme-value="auto" aria-pressed="false"> 
+              <svg class="bi me-2 opacity-50" aria-hidden="true"><use href="#circle-half"></use></svg>
+              Auto
+              <div class="container0">
+              <svg class="bi ms-auto d-none" aria-hidden="true"><use href="#check2"></use></svg> 
+            </button> 
+          </li> 
+        </ul> 
+      </div>  ]
+
+      <main class="flex-shrink-0"> 
+        <div class="container0 ">
+          <div class="item1">
+            <h1 class="mt-5 item">iCoder</h1> 
+          </div> 
+          <div class="item">
+          <p class="lead item ">Join the millions learning the tech skills needed to grow in their careers and build the lives they want.</p> 
+        </div>
+        <div class="item">
+          <button type="button" class="btn btn-warning btn-lg item">Sign in now!</button> 
+        </div>
+        </div> 
+      </main> 
+
+      <footer class="footer mt-auto  bg-body-tertiary">
+        <div class="container3"> 
+         
+            <div class="item">
+              <p>
+                <strong>Subjects</strong>
+              </p>
+              <ul>
+                <li>AI</li>
+                <li>Cloud computing</li>
+                <li>Code foundations</li>
+                <li>Computer science</li>
+                <li>Cybersecurity</li>
+                <li>Data analytics</li>
+                <li>Data science</li>
+                <li>Data visualization</li>
+                <li>Developer tools</li>
+                <li>DevOps</li>
+                <li>Game development</li>
+                <li>IT</li>
+              </ul>
+            </div>
+            <div class="item">
+              <p>
+                <strong>Languages</strong>
+              </p>
+              <ul>
+                <li>Bash</li>
+                <li>C</li>
+                <li>C++</li>
+                <li>C#</li>
+                <li>Go</li>
+                <li>HTML & CSS</li>
+                <li>Java</li>
+                <li>JavaScript</li>
+                <li>Kotlin</li>
+                <li>PHP</li>
+                <li>Python</li>
+                <li>R</li>
+                <li>Ruby</li>
+                <li>SQL</li>
+                <li>Swift</li>
+              </ul>
+            </div>
+            <div class="item">
+              <p>
+                <strong>Resources</strong>
+              </p>
+              <ul>
+                <li>Articles</li>
+                <li>Blog</li>
+                <li>Cheatsheets</li>
+                <li>Code challenges</li>
+                <li>Docs</li>
+                <li>Projects</li>
+                <li>Videos</li>
+                <li>Workspaces</li>
+                <li>Support</li>
+                <li>Help Center</li>
+              </ul>
+            </div>
+          </div>
+          
+      </footer>
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+  </body>
+</html>

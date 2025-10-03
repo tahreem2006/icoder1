@@ -1,0 +1,118 @@
+.container5{
+  display:flex;
+  flex-direction: column;
+}
+.container3 {
+  display: flex;
+  height:600px;
+  align-items: center;   
+  justify-content: space-evenly;
+  background-color: darkslateblue;
+  color:white;
+}
+.itemltr{
+  margin-left: 200px;
+}
+.container1{
+  border: 4px solid silver;
+  box-shadow: 
+      4px 4px 8px rgba(0, 0, 0, 0.3), /* outer shadow */
+      inset 2px 2px 4px rgba(255, 255, 255, 0.7), /* highlight */
+      inset -2px -2px 4px rgba(0, 0, 0, 0.2);   /* inner shadow */
+  padding: 20px;
+  text-align: center;
+  display:flex;
+  height:500px;
+  margin:100px;
+  justify-content: space-between;
+  align-items: center;
+  background-color:#F8F8F8;
+}
+.container1 img{
+  height:400px;
+  width:400px;
+  margin:50px;
+  border-radius: 25px; 
+  background-color:#F8F8F8;
+}
+.textu{
+  display:flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin-right:150px;
+  margin-left:150px;
+  background-color:#F8F8F8;
+  text-align: left;
+}
+.textu h1{
+  margin-bottom:20px;
+}
+.bd-mode-toggle{
+  fill:yellow;
+}
+.rvs{
+  flex-direction: row-reverse;
+}
+
+/* ---------------- RESPONSIVE DESIGN ---------------- */
+
+/* Medium screens (tablets) */
+@media (max-width: 992px) {
+  .container1 {
+      flex-direction: column;
+      height: auto;
+      margin: 40px 20px;
+      text-align: center;
+  }
+  .container1 img {
+      width: 80%;
+      height: auto;
+      margin: 20px auto;
+  }
+  .textu {
+      margin: 20px;
+  }
+  .rvs {
+      flex-direction: column; /* no reverse on smaller screens */
+  }
+  .container3 {
+      flex-direction: column;
+      height: auto;
+      padding: 40px 20px;
+      text-align: center;
+  }
+  .container3 .item {
+      margin-bottom: 20px;
+  }
+}
+
+/* Small screens (mobiles) */
+@media (max-width: 576px) {
+  .container1 {
+      margin: 20px 10px;
+      padding: 15px;
+  }
+  .container1 img {
+      width: 100%;
+      height: auto;
+      margin: 10px 0;
+  }
+  .textu {
+      margin: 10px 0;
+  }
+  .textu h1 {
+      font-size: 1.4rem;
+  }
+  .textu p {
+      font-size: 0.95rem;
+      line-height: 1.4;
+  }
+  .container3 {
+      flex-direction: column;
+      padding: 20px 10px;
+  }
+}
+.dob{
+  display:flex;
+ }
+  

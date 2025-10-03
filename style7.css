@@ -1,0 +1,65 @@
+.contact{
+    width:100%;
+    display: flex;
+     
+    flex-direction: column;
+     justify-content: center;
+    align-items: center;
+}
+.form-floating{
+    width:70%;
+}
+ 
+.contact h1{
+    margin:40px;
+}
+.contact-heading{
+    display: flex;
+    
+    justify-content: center;
+}
+.btnbu{
+    display: flex;
+    justify-content: center;
+    margin-top:30px;
+    margin-bottom:50px;
+
+
+}
+.btnbu button{
+   width:180px;
+}
+.form-floating{
+    margin:30px;
+}
+.container3 {
+    /* This is the essential property to align children side-by-side */
+    display: flex;
+  
+    /* --- Optional properties for better spacing and alignment --- */
+  height:600px;
+    /* Adds space between the items */
+ align-items: center;   
+  justify-content: space-evenly;
+  background-color: darkslateblue;
+    color:white;
+
+    /* Horizontally aligns items. Other options: flex-start, center, space-between */
+     
+  }
+  .dob{
+    display:flex;
+   }
+    .bullets{
+        width:70%;
+        height:50px;
+        margin-top:20px;
+    }
+    .bullets select{
+        width:100%;
+        height:50px;
+       
+      
+
+    }
+     

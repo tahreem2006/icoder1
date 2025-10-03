@@ -1,0 +1,48 @@
+.container3 {
+    /* This is the essential property to align children side-by-side */
+    display: flex;
+  
+    /* --- Optional properties for better spacing and alignment --- */
+  height:600px;
+    /* Adds space between the items */
+ align-items: center;   
+  justify-content: space-evenly;
+  background-color: darkslateblue;
+    color:white;
+
+    /* Horizontally aligns items. Other options: flex-start, center, space-between */
+     
+  }
+  .container0{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+     background-color: black;
+     align-items: center;
+     color:white;
+    height:330px;
+    align-items: center;
+  }
+  .item1 h1{
+    /* --- Border --- */
+    /* width | style | color   */
+    border: 2px solid black;
+   color:black;
+    /* --- Shadow --- */
+    /* offset-x | offset-y | blur | color  */
+    box-shadow: 5px 10px 15px rgba(0, 0, 0, 0.3);
+  
+    /* Adding some other styles for a better look */
+    padding: 20px;
+    border-radius: 8px; /* Optional: gives the card rounded corners */
+    background-color: white;
+  }
+   .bd-mode-toggle
+   {
+    fill:white;
+   }
+   .dob{
+    display:flex;
+   }
+   
+    
